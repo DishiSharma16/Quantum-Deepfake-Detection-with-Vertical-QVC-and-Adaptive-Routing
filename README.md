@@ -83,7 +83,7 @@ The adaptive approach achieves a 54.32% reduction in average circuit executions,
 
 The project includes an interactive Streamlit dashboard with:
 
-- Live Video Analysis
+- Live Video Analysis - Tested on videos (REAL/DEEPFAKE) from the dataset and even from foreign datasets.
 - Quantum Decision Trace
 - Resource–Performance Analysis
 - Experimental Evidence
