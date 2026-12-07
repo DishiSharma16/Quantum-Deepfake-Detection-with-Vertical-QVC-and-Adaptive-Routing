@@ -1,6 +1,6 @@
 # Quantum-Deepfake-Detection-with-Vertical-QVC-and-Adaptive-Routing
 
-A hybrid classical–quantum deepfake video detection system combining computer vision, Variational Quantum Circuits (VQCs), and adaptive resource-aware routing.
+A hybrid classical–quantum deepfake video detection system combining computer vision, Vertical Variational Quantum Circuits (VQCs), and adaptive resource-aware routing.
 
 ## Overview
 
