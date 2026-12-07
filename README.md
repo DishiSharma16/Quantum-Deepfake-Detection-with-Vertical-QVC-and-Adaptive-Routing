@@ -4,7 +4,7 @@ A hybrid classical–quantum deepfake video detection system combining computer 
 
 ## Overview
 
-This project explores quantum machine learning for REAL and DEEPFAKE video classification. It uses pretrained ResNet18 for facial feature extraction, PCA for dimensionality reduction, and four independent Vertical Variational Quantum Circuits (QVCs) for quantum feature processing.
+This project explores quantum machine learning for REAL and DEEPFAKE video classification. It uses YuNet and pretrained ResNet18 for facial feature extraction, PCA for dimensionality reduction, and four independent Vertical Variational Quantum Circuits (QVCs) for quantum feature processing.
 
 An adaptive routing mechanism is also implemented to reduce the average number of circuit executions while evaluating the trade-off between computational resources and classification performance.
 
